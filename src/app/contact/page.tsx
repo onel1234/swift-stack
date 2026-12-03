@@ -4,11 +4,11 @@ import { PageShellClient } from '@/components/PageShellClient';
 import { QuoteFunnel } from '@/components/QuoteFunnel';
 import { SubpageFaqList } from '@/components/SubpageFaqList';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { EmailAddress, EmailLink } from '@/components/EmailLink';
 import { TrackedPhoneAnchor, TrackedWhatsAppAnchor } from '@/components/TrackedLinks';
 import { getBreadcrumbSchema, getContactPageSchema, getFaqSchema } from '@/lib/schema';
 import {
   DEFAULT_SOCIAL_IMAGES,
-  SITE_EMAIL,
   SITE_LOCATION_LABEL,
   SITE_NAME,
   SITE_PHONE_DISPLAY,
@@ -145,10 +145,12 @@ export default function ContactPage() {
                     <span className={styles.channelValue}>{SITE_PHONE_DISPLAY}</span>
                   </TrackedPhoneAnchor>
 
-                  <a href={`mailto:${SITE_EMAIL}`} className={styles.contactChannelLink}>
+                  <EmailLink className={styles.contactChannelLink}>
                     <span className={styles.channelLabel}>Email Desk</span>
-                    <span className={styles.channelValue}>{SITE_EMAIL}</span>
-                  </a>
+                    <span className={styles.channelValue}>
+                      <EmailAddress />
+                    </span>
+                  </EmailLink>
 
                   <div className={styles.contactChannelLink}>
                     <span className={styles.channelLabel}>Operating Base</span>
