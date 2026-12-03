@@ -6,11 +6,11 @@ import Image from 'next/image';
 import {
   getWhatsAppUrl,
   PRIMARY_SERVICES,
-  SITE_EMAIL,
   SITE_LOCATION_LABEL,
   SITE_PHONE_DISPLAY,
   SITE_PHONE_E164,
 } from '@/lib/site';
+import { EmailAddress, EmailLink } from '@/components/EmailLink';
 import { trackPhoneClick, trackWhatsAppClick } from '@/lib/analytics';
 
 interface FooterProps {
@@ -38,8 +38,7 @@ export function Footer({ onOpenContact }: FooterProps) {
         <div className="ref-footer-middle">
           <div className="ref-footer-contact">
             <span className="ref-footer-contact-lbl">Direct agency desk:</span>
-            <a
-              href={`mailto:${SITE_EMAIL}`}
+            <EmailLink
               onClick={(e) => {
                 if (onOpenContact) {
                   e.preventDefault();
@@ -48,9 +47,9 @@ export function Footer({ onOpenContact }: FooterProps) {
               }}
               className="ref-footer-email-link"
             >
-              {SITE_EMAIL}
+              <EmailAddress />
               <span className="ref-footer-arrow">↗</span>
-            </a>
+            </EmailLink>
             <div className="ref-footer-contact-meta">
               <a
                 href={`tel:${SITE_PHONE_E164}`}

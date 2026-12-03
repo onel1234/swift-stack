@@ -4,12 +4,12 @@ import React from 'react';
 import { QuoteFunnel } from '@/components/QuoteFunnel';
 import {
   getWhatsAppUrl,
-  SITE_EMAIL,
   SITE_LOCATION_LABEL,
   SITE_PHONE_DISPLAY,
   SITE_PHONE_E164,
   type QuoteServiceOption,
 } from '@/lib/site';
+import { EmailLink } from '@/components/EmailLink';
 import { trackPhoneClick, trackWhatsAppClick } from '@/lib/analytics';
 
 interface QuoteSectionProps {
@@ -78,9 +78,7 @@ export function QuoteSection({
               </a>
             </div>
             <div className="quote-direct-meta">
-              <a href={`mailto:${SITE_EMAIL}`} className="quote-meta-link">
-                {SITE_EMAIL}
-              </a>
+              <EmailLink className="quote-meta-link" />
               <span className="quote-meta-dot" aria-hidden="true">&bull;</span>
               <span>{SITE_LOCATION_LABEL}</span>
             </div>
