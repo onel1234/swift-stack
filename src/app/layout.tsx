@@ -7,7 +7,7 @@ import { LenisProvider } from '@/components/LenisProvider';
 import { AdaptiveScale } from '@/components/AdaptiveScale';
 import { WebVitalsReporter } from '@/components/analytics/WebVitalsReporter';
 import { WhatsAppButton } from '@/components/WhatsAppButton';
-import { DEFAULT_SOCIAL_IMAGES, SITE_NAME, SITE_URL } from '@/lib/site';
+import { DEFAULT_SOCIAL_IMAGES, SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site';
 
 const onest = Onest({
   subsets: ['latin'],
@@ -32,28 +32,26 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
+  publisher: SITE_NAME,
   metadataBase: new URL(SITE_URL),
   title: {
     default: 'Web Development Company Sri Lanka | Swift Stack Digital',
     template: '%s | Swift Stack Digital',
   },
-  description:
-    'Swift Stack Digital is a Sri Lanka web development, e-commerce, custom software, SEO, and AI automation company serving Colombo, Sri Lanka, and global clients.',
+  description: SITE_DESCRIPTION,
   openGraph: {
     type: 'website',
     locale: 'en_US',
     url: SITE_URL,
     siteName: SITE_NAME,
     title: 'Web Development Company Sri Lanka | Swift Stack Digital',
-    description:
-      'Custom websites, e-commerce stores, custom CRM software, SEO services, and AI automation built in Sri Lanka for local and international businesses.',
+    description: SITE_DESCRIPTION,
     images: DEFAULT_SOCIAL_IMAGES,
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Web Development Company Sri Lanka | Swift Stack Digital',
-    description:
-      'Custom websites, e-commerce stores, custom CRM software, SEO services, and AI automation built for growth.',
+    description: SITE_DESCRIPTION,
     images: DEFAULT_SOCIAL_IMAGES.map((img) => img.url),
   },
   robots: {

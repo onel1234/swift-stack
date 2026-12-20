@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     absolute: `Contact ${SITE_NAME} | Free Website & Software Consultation Sri Lanka`,
   },
   description:
-    'Get a free website, e-commerce, CRM software, SEO, or AI automation quotation from Swift Stack Digital. Toggle LKR or USD budgets, message via WhatsApp (+94 75 8441413), or schedule a consultation.',
+    'Get a free quote from Swift Stack Digital for a website, online store or custom software. Choose a budget in LKR or USD or chat on WhatsApp.',
   alternates: {
     canonical: '/contact',
   },
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `Contact ${SITE_NAME}`,
-    description: 'Get a free website, e-commerce, or custom software quotation.',
+    description: 'Get a free quote for a website, online store or custom software from Swift Stack Digital.',
     images: DEFAULT_SOCIAL_IMAGES.map((img) => img.url),
   },
 };

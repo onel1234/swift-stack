@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { AppProvider } from '@/components/AppContext';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/Footer';
@@ -497,6 +497,7 @@ export function ServicePageTemplate({ data }: { data: ServicePageData }) {
                       <button
                         type="button"
                         aria-expanded={isOpen}
+                        aria-controls={`faq-answer-${idx}`}
                         onClick={() => setOpenFaq(isOpen ? null : idx)}
                         className={styles.faqTrigger}
                       >
@@ -508,19 +509,16 @@ export function ServicePageTemplate({ data }: { data: ServicePageData }) {
                         </div>
                       </button>
 
-                      <AnimatePresence initial={false}>
-                        {isOpen && (
-                          <motion.div
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: 'auto', opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.25, ease: 'easeInOut' }}
-                            style={{ overflow: 'hidden' }}
-                          >
-                            <div className={styles.faqAnswer}>{faq.a}</div>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
+                      <motion.div
+                        id={`faq-answer-${idx}`}
+                        aria-hidden={!isOpen}
+                        initial={false}
+                        animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+                        transition={{ duration: 0.25, ease: 'easeInOut' }}
+                        style={{ overflow: 'hidden' }}
+                      >
+                        <div className={styles.faqAnswer}>{faq.a}</div>
+                      </motion.div>
                     </div>
                   );
                 })}

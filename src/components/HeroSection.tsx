@@ -394,11 +394,9 @@ export function HeroSection({ onOpenMenu, onOpenContact }: HeroSectionProps) {
             alignItems: 'center',
           }}
         >
-          <span className="hero-hl-desktop" style={{ display: 'inline-block', whiteSpace: 'nowrap' }}>
-            Websites, Stores &amp; Software
-          </span>
-          <span className="hero-hl-mobile-1">Websites, Stores</span>
-          <span className="hero-hl-mobile-2">&amp; Custom Software</span>
+          <span className="hero-hl-first">
+            Websites, Stores{' '}<span>&amp; Software</span>
+          </span>{' '}
           <span className="hero-gradient-text hero-hl-gradient" style={{ display: 'inline-block', whiteSpace: 'nowrap' }}>
             Built for Real Growth
           </span>
@@ -645,12 +643,8 @@ export function HeroSection({ onOpenMenu, onOpenContact }: HeroSectionProps) {
           border-color: rgba(255, 255, 255, 0.45) !important;
         }
 
-        .hero-hl-desktop {
-          display: inline-block;
-        }
-        .hero-hl-mobile-1,
-        .hero-hl-mobile-2 {
-          display: none;
+        .hero-hl-first {
+          white-space: nowrap;
         }
 
         @media (min-aspect-ratio: 16/9) and (min-width: 901px) {
@@ -703,13 +697,8 @@ export function HeroSection({ onOpenMenu, onOpenContact }: HeroSectionProps) {
             color: #7dd3fc !important;
           }
 
-          .hero-hl-desktop {
-            display: none !important;
-          }
-          .hero-hl-mobile-1,
-          .hero-hl-mobile-2 {
-            display: block !important;
-            white-space: nowrap !important;
+          .hero-hl-first span {
+            display: block;
           }
           .hero-hl-gradient {
             white-space: nowrap !important;

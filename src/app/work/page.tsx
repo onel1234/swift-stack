@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     absolute: `Our Work & Case Studies | ${SITE_NAME}`,
   },
   description:
-    'Explore websites, e-commerce stores (Ceylon Naturalist, Chill Co. loyalty & affiliate storefront), custom software, and high-speed web builds by Swift Stack Digital.',
+    'Explore Swift Stack Digital projects, from a loyalty programme for Chill Co. to an online store for Ceylon Naturalist and B2B lead automation.',
   alternates: {
     canonical: '/work',
   },

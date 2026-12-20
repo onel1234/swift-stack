@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { HOME_FAQS } from '@/data/faqs';
 import { trackCtaClick } from '@/lib/analytics';
 
@@ -103,6 +103,7 @@ export function FaqSection({ onOpenContact }: FaqSectionProps) {
                   type="button"
                   onClick={() => toggleFaq(item.id)}
                   aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${item.id}`}
                   className="faq-trigger"
                 >
                   <div className="faq-left">
@@ -136,22 +137,18 @@ export function FaqSection({ onOpenContact }: FaqSectionProps) {
                   </div>
                 </button>
 
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      key={`answer-${item.id}`}
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
-                      style={{ overflow: 'hidden' }}
-                    >
-                      <div className="faq-answer-content">
-                        <p className="faq-answer-text">{item.answer}</p>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                <motion.div
+                  id={`faq-answer-${item.id}`}
+                  aria-hidden={!isOpen}
+                  initial={false}
+                  animate={{ height: isOpen ? 'auto' : 0, opacity: isOpen ? 1 : 0 }}
+                  transition={{ duration: 0.32, ease: [0.16, 1, 0.3, 1] }}
+                  style={{ overflow: 'hidden' }}
+                >
+                  <div className="faq-answer-content">
+                    <p className="faq-answer-text">{item.answer}</p>
+                  </div>
+                </motion.div>
               </motion.div>
             );
           })}

@@ -29,6 +29,7 @@ export interface BlogPost {
   excerpt: string;
   keyTakeaways: string[];
   sections: BlogSection[];
+  relatedGuideSlugs: string[];
   relatedServiceHref: string;
   relatedServiceLabel: string;
   quoteServiceDefault: QuoteServiceOption;
@@ -41,9 +42,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'website-cost-in-sri-lanka-2026',
     title: 'How Much Does a Website Cost in Sri Lanka in 2026?',
-    metaTitle: 'How Much Does a Website Cost in Sri Lanka in 2026? | Pricing Guide',
+    metaTitle: 'How Much Does a Website Cost in Sri Lanka in 2026?',
     metaDescription:
-      'Transparent breakdown of business website, e-commerce, and custom web software costs in Sri Lanka for 2026 in LKR & USD—what affects price and how to avoid cheap template traps.',
+      'Compare 2026 website prices in Sri Lanka in LKR and USD. See what a business site, online store or custom web app costs and which fees recur.',
     category: 'Pricing & Planning',
     targetAudience: 'Sri Lankan business owners ready to budget and hire',
     readingTime: '6 min read',
@@ -101,6 +102,11 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
     ],
+    relatedGuideSlugs: [
+      'wordpress-vs-custom-website-sri-lanka',
+      'ecommerce-website-cost-sri-lanka',
+      'why-your-business-needs-a-professional-website',
+    ],
     relatedServiceHref: '/web-development',
     relatedServiceLabel: 'Explore Web Development Services Sri Lanka',
     quoteServiceDefault: 'Business website',
@@ -123,7 +129,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'WordPress vs Custom Website: Which Is Better for Your Business?',
     metaTitle: 'WordPress vs Custom Website (Next.js) — Which Should You Choose?',
     metaDescription:
-      'Practical comparison of WordPress vs custom Next.js websites for Sri Lankan businesses covering mobile speed, SEO visibility, maintenance, and total 2-year cost.',
+      'Compare WordPress and custom Next.js websites for Sri Lankan businesses on mobile speed, SEO, maintenance and total cost over two years.',
     category: 'Technology Decisions',
     targetAudience: 'Founders and managers comparing agencies and tech stacks',
     readingTime: '5 min read',
@@ -175,6 +181,11 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
     ],
+    relatedGuideSlugs: [
+      'website-cost-in-sri-lanka-2026',
+      'why-your-business-needs-a-professional-website',
+      'custom-software-vs-ready-made-software',
+    ],
     relatedServiceHref: '/web-development',
     relatedServiceLabel: 'See Our Custom Web Development Stack',
     quoteServiceDefault: 'Business website',
@@ -195,9 +206,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-to-start-an-online-store-sri-lanka',
     title: 'How to Start an Online Store in Sri Lanka (Complete 2026 Guide)',
-    metaTitle: 'How to Start an Online Store in Sri Lanka | Payments, Couriers & Storefront',
+    metaTitle: 'How to Start an Online Store in Sri Lanka',
     metaDescription:
-      'Step-by-step guide to launching a profitable e-commerce business in Sri Lanka: choosing platforms, accepting LKR & international payments, courier integration, and getting Google traffic.',
+      'Start an online store in Sri Lanka with a step-by-step guide to choosing a platform, accepting payments, arranging deliveries and attracting customers.',
     category: 'E-Commerce Guide',
     targetAudience: 'Sri Lankan retail brands moving beyond Instagram/WhatsApp DMs',
     readingTime: '7 min read',
@@ -241,6 +252,11 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
     ],
+    relatedGuideSlugs: [
+      'ecommerce-website-cost-sri-lanka',
+      'how-to-automate-your-business-with-ai',
+      'website-cost-in-sri-lanka-2026',
+    ],
     relatedServiceHref: '/ecommerce-development',
     relatedServiceLabel: 'Explore E-Commerce Website Development Sri Lanka',
     quoteServiceDefault: 'E-commerce website',
@@ -263,7 +279,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: 'How Much Does an E-Commerce Website Cost in Sri Lanka?',
     metaTitle: 'E-Commerce Website Cost in Sri Lanka (2026 Breakdown)',
     metaDescription:
-      'Complete breakdown of e-commerce website development costs in Sri Lanka: WooCommerce, Shopify vs custom Next.js stores, payment gateway fees, and loyalty features.',
+      'Compare e-commerce website costs in Sri Lanka for 2026, from starter stores to custom platforms with payment gateways and loyalty rewards.',
     category: 'Pricing & E-Commerce',
     targetAudience: 'E-commerce prospects budgeting for a new store or migration',
     readingTime: '5 min read',
@@ -301,6 +317,11 @@ export const BLOG_POSTS: BlogPost[] = [
           'A custom-engineered Next.js store or lean commerce architecture bakes features like affiliate links and VIP rewards directly into your platform once, keeping ongoing monthly overhead minimal.',
         ],
       },
+    ],
+    relatedGuideSlugs: [
+      'how-to-start-an-online-store-sri-lanka',
+      'website-cost-in-sri-lanka-2026',
+      'custom-software-vs-ready-made-software',
     ],
     relatedServiceHref: '/ecommerce-development',
     relatedServiceLabel: 'Compare E-Commerce Solutions at Swift Stack',
@@ -356,6 +377,11 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
     ],
+    relatedGuideSlugs: [
+      'website-cost-in-sri-lanka-2026',
+      'wordpress-vs-custom-website-sri-lanka',
+      'how-to-start-an-online-store-sri-lanka',
+    ],
     relatedServiceHref: '/seo-services',
     relatedServiceLabel: 'See How Technical SEO & Web Speed Capture Leads',
     quoteServiceDefault: 'Business website',
@@ -372,9 +398,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-to-automate-your-business-with-ai',
     title: 'How to Automate Your Business Using AI (Practical Workflows for SMEs)',
-    metaTitle: 'How to Automate Your Business Using AI in Sri Lanka | Practical Guide',
+    metaTitle: 'How to Automate Your Business Using AI in Sri Lanka',
     metaDescription:
-      'Skip generic AI hype. Learn high-ROI workflows Sri Lankan businesses use today: 24/7 lead qualification, WhatsApp/web support agents, document extraction, and CRM routing.',
+      'See how Sri Lankan businesses can use AI to answer WhatsApp enquiries, qualify leads, extract data from documents and update CRM records.',
     category: 'AI & Automation',
     targetAudience: 'Founders & ops leads overwhelmed by repetitive manual admin',
     readingTime: '6 min read',
@@ -410,6 +436,11 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
     ],
+    relatedGuideSlugs: [
+      'custom-software-vs-ready-made-software',
+      'how-to-start-an-online-store-sri-lanka',
+      'why-your-business-needs-a-professional-website',
+    ],
     relatedServiceHref: '/ai-automation',
     relatedServiceLabel: 'Explore AI Automation Services at Swift Stack',
     quoteServiceDefault: 'AI automation',
@@ -426,9 +457,9 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'custom-software-vs-ready-made-software',
     title: 'Custom Software vs Ready-Made Software: How to Make the Right Call',
-    metaTitle: 'Custom Software vs Ready-Made SaaS | Decision Guide for Businesses',
+    metaTitle: 'Custom Software vs Ready-Made SaaS',
     metaDescription:
-      'Should your company pay monthly for off-the-shelf SaaS subscriptions or commission custom software / CRM? Compare long-term cost, workflow fit, and ownership.',
+      'Should you buy a software subscription or build a custom CRM? Compare long-term costs, ownership and how each option fits your daily workflow.',
     category: 'Software Architecture',
     targetAudience: 'Growing companies outgrowing Excel sheets and generic tools',
     readingTime: '6 min read',
@@ -466,6 +497,11 @@ export const BLOG_POSTS: BlogPost[] = [
           'You rarely need to replace your accounting tool like QuickBooks or Xero. Instead, keep standard accounting ready-made and build a focused custom operations/CRM web app around your quoting, order tracking, inventory, or customer portal—integrated cleanly via APIs.',
         ],
       },
+    ],
+    relatedGuideSlugs: [
+      'how-to-automate-your-business-with-ai',
+      'wordpress-vs-custom-website-sri-lanka',
+      'ecommerce-website-cost-sri-lanka',
     ],
     relatedServiceHref: '/custom-software',
     relatedServiceLabel: 'Explore Custom Software & CRM Development',
