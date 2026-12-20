@@ -122,9 +122,9 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
   'web-development': {
     slug: 'web-development',
     breadcrumbLabel: 'Web Development',
-    metaTitle: 'Website Development Services Sri Lanka | Custom Next.js & React',
+    metaTitle: 'Business Website Development in Sri Lanka | Next.js',
     metaDescription:
-      'Commercial website development services in Sri Lanka and Colombo. Swift Stack Digital builds fast Next.js, React, and business websites designed to rank on Google and convert enquiries.',
+      'Get a mobile-friendly business website in Sri Lanka built with Next.js and React, with dedicated service pages, enquiry forms and WhatsApp links.',
     serviceSchemaName: 'Website Development Services Sri Lanka',
     serviceType: 'Web Development & Business Website Design',
     quoteServiceDefault: 'Business website',
@@ -133,7 +133,7 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
       titlePrefix: 'Website Development',
       titleItalic: 'Sri Lanka',
       subtitle:
-        'We build fast, mobile-first Next.js and React websites for ambitious businesses in Colombo, across Sri Lanka, and worldwide—engineered to rank on Google and turn visitors into enquiries.',
+        'We build mobile-friendly business websites in Next.js and React for companies in Sri Lanka. We can pair service pages with case studies and quote requests by form or WhatsApp.',
       primaryCtaLabel: 'Get a Free Website Quote',
       secondaryCtaLabel: 'Explore Case Studies',
       secondaryCtaHref: '#featured-work',
@@ -320,9 +320,9 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
   'ecommerce-development': {
     slug: 'ecommerce-development',
     breadcrumbLabel: 'E-Commerce Development',
-    metaTitle: 'E-Commerce Website Development Sri Lanka | Fast Online Stores',
+    metaTitle: 'E-Commerce Website Development in Sri Lanka',
     metaDescription:
-      'Custom e-commerce website development in Sri Lanka. PayHere, Stripe, Genie/KOKO-ready checkouts, loyalty & affiliate systems, and high-converting mobile storefronts.',
+      'Launch an online store in Sri Lanka with mobile checkout, PayHere payments, cash on delivery, loyalty rewards and affiliate tracking.',
     serviceSchemaName: 'E-Commerce Website Development Sri Lanka',
     serviceType: 'E-Commerce Storefront & Checkout Engineering',
     quoteServiceDefault: 'E-commerce website',
@@ -331,7 +331,7 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
       titlePrefix: 'E-Commerce Development',
       titleItalic: 'Sri Lanka',
       subtitle:
-        'Turn social media followers and Google searchers into paying customers with fast mobile storefronts, local Sri Lankan & global payments, loyalty rewards, and frictionless checkout.',
+        'We build online stores for Sri Lankan retailers with product variants, stock tracking, PayHere and cash on delivery. We can also integrate loyalty points and referral rewards.',
       primaryCtaLabel: 'Estimate My Online Store',
       secondaryCtaLabel: 'See Store Case Studies',
       secondaryCtaHref: '#featured-work',
@@ -518,9 +518,9 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
   'custom-software': {
     slug: 'custom-software',
     breadcrumbLabel: 'Custom Software & CRM',
-    metaTitle: 'Custom Software & CRM Development Sri Lanka | Tailored Apps',
+    metaTitle: 'Custom Software and CRM Development in Sri Lanka',
     metaDescription:
-      'Custom software development and bespoke CRM systems in Sri Lanka. Internal portals, SaaS products, inventory/booking workflows, and API integrations built around your operations.',
+      'Build custom software in Sri Lanka for your team. Connect CRM, booking, inventory and client portals to the tools you already use.',
     serviceSchemaName: 'Custom Software Development Sri Lanka',
     serviceType: 'Custom Software, CRM & Web Application Engineering',
     quoteServiceDefault: 'Custom software / CRM',
@@ -529,7 +529,7 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
       titlePrefix: 'Custom Software',
       titleItalic: 'Development',
       subtitle:
-        'Stop forcing your business into rigid spreadsheets or expensive per-seat SaaS subscriptions. We engineer tailored CRMs, client portals, booking platforms, and internal web software built around your exact workflow.',
+        'We build custom CRMs, booking systems and client portals for Sri Lankan businesses. Your team can assign enquiries, check availability and track follow-ups without copying records between spreadsheets.',
       primaryCtaLabel: 'Scope My Software Project',
       secondaryCtaLabel: 'Explore Software Approach',
       secondaryCtaHref: '#featured-work',
@@ -716,9 +716,9 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
   'seo-services': {
     slug: 'seo-services',
     breadcrumbLabel: 'SEO & Core Web Vitals',
-    metaTitle: 'SEO Services Sri Lanka & Core Web Vitals Optimization',
+    metaTitle: 'Technical SEO Services in Sri Lanka | Site Audits',
     metaDescription:
-      'Data-driven SEO services in Sri Lanka plus technical Core Web Vitals optimization. Fix indexing issues, rank for commercial Sri Lankan buyer searches, and turn traffic into enquiries.',
+      'Find out what keeps your website from appearing in Google Search. Our Sri Lanka SEO team audits indexing, improves page speed and tracks enquiries.',
     serviceSchemaName: 'SEO Services Sri Lanka',
     serviceType: 'Technical SEO, Search Strategy & Web Performance Optimization',
     quoteServiceDefault: 'SEO services',
@@ -727,7 +727,7 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
       titlePrefix: 'SEO Services',
       titleItalic: 'Sri Lanka',
       subtitle:
-        'Get your business found by buyers actively searching for your products and services on Google—backed by technical SEO fixes, high-intent service content, and Core Web Vitals optimization.',
+        'We use Google Search Console to check which pages Google can index and which searches bring visitors to your site. We fix crawl errors, improve page speed and track enquiries from organic search.',
       primaryCtaLabel: 'Request Free SEO Audit',
       secondaryCtaLabel: 'See Speed & Growth Proof',
       secondaryCtaHref: '#featured-work',
@@ -914,9 +914,9 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
   'ai-automation': {
     slug: 'ai-automation',
     breadcrumbLabel: 'AI Automation Services',
-    metaTitle: 'AI Automation Services Sri Lanka | Business Workflows & Agents',
+    metaTitle: 'AI Automation in Sri Lanka | WhatsApp and CRM Workflows',
     metaDescription:
-      'Practical AI automation services in Sri Lanka. Custom WhatsApp & web support agents, automated lead qualification, document parsing, and CRM workflow pipelines.',
+      'Automate WhatsApp support, qualify leads and update your CRM with AI workflows built for Sri Lankan businesses.',
     serviceSchemaName: 'AI Automation Services Sri Lanka',
     serviceType: 'Business Workflow Automation & Custom AI Agents',
     quoteServiceDefault: 'AI automation',
@@ -925,7 +925,7 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
       titlePrefix: 'AI Automation',
       titleItalic: 'Services',
       subtitle:
-        'Cut through the AI hype with workflows that actually save hours every week—custom customer support assistants, instant WhatsApp/web lead qualification, and automated CRM & invoice pipelines.',
+        'We connect WhatsApp, email and your CRM so your team can respond to enquiries in one place. An AI assistant can answer routine questions from approved information and pass uncertain requests to a person.',
       primaryCtaLabel: 'Automate a Workflow',
       secondaryCtaLabel: 'Explore Use Cases',
       secondaryCtaHref: '#featured-work',
@@ -1110,9 +1110,9 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
   'ui-ux-design': {
     slug: 'ui-ux-design',
     breadcrumbLabel: 'UI/UX Design',
-    metaTitle: 'UI/UX & Website Design Sri Lanka | Conversion-Focused Systems',
+    metaTitle: 'Website and UI/UX Design in Sri Lanka | Figma Prototypes',
     metaDescription:
-      'Modern UI/UX and website design in Sri Lanka. Clear messaging, trustworthy brand presentation, Figma design systems, and WCAG-accessible interfaces built to convert.',
+      'Plan your website or app with a Sri Lankan UI/UX team. Review Figma prototypes and test mobile navigation, enquiry forms and checkout before development.',
     serviceSchemaName: 'UI/UX & Website Design Sri Lanka',
     serviceType: 'UI/UX Design & Digital Product Interface Design',
     quoteServiceDefault: 'UI/UX redesign',
@@ -1121,7 +1121,7 @@ export const SERVICES_BY_SLUG: Record<string, ServicePageData> = {
       titlePrefix: 'Website & UI/UX',
       titleItalic: 'Design',
       subtitle:
-        'Transform confusing or dated interfaces into clear, credible digital experiences engineered to earn visitor trust in the first 5 seconds and guide users smoothly to enquiry.',
+        'We design websites and app interfaces in Figma for Sri Lankan businesses. Test how customers find a service, request a quote or complete checkout on mobile before development starts.',
       primaryCtaLabel: 'Start a Design Project',
       secondaryCtaLabel: 'Explore Design Portfolio',
       secondaryCtaHref: '#design-work',

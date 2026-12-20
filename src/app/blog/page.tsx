@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     absolute: `Sri Lanka Web, E-Commerce & Software Buyer Guides | ${SITE_NAME}`,
   },
   description:
-    'Honest guides on website costs in Sri Lanka (2026), WordPress vs custom React/Next.js, starting an online store, custom CRM ROI, and practical AI business automation.',
+    'Compare website costs in Sri Lanka, choose between WordPress and custom development, and learn how to launch an online store or automate daily tasks.',
   alternates: {
     canonical: '/blog',
   },

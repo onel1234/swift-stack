@@ -7,14 +7,13 @@ import {
   getOrganizationAndServiceGraphSchema,
   getWebSiteSchema,
 } from '@/lib/schema';
-import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: {
     absolute: 'Web Development Company Sri Lanka | Swift Stack Digital',
   },
-  description:
-    'Swift Stack Digital builds fast business websites, e-commerce online stores, custom CRM software, technical SEO, and practical AI automation for companies in Sri Lanka and worldwide.',
+  description: SITE_DESCRIPTION,
   alternates: {
     canonical: '/',
   },
@@ -23,14 +22,12 @@ export const metadata: Metadata = {
     url: SITE_URL,
     siteName: SITE_NAME,
     title: 'Web Development Company Sri Lanka | Swift Stack Digital',
-    description:
-      'Custom websites, e-commerce online stores, custom CRM software, SEO services, and AI automation built for business growth.',
+    description: SITE_DESCRIPTION,
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Web Development Company Sri Lanka | Swift Stack Digital',
-    description:
-      'Custom websites, e-commerce online stores, custom CRM software, SEO services, and AI automation built for business growth.',
+    description: SITE_DESCRIPTION,
   },
 };
 

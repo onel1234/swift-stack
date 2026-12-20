@@ -66,7 +66,9 @@ export default async function BlogPostPage({ params }: Props) {
     notFound();
   }
 
-  const otherGuides = BLOG_POSTS.filter((item) => item.slug !== post.slug).slice(0, 3);
+  const otherGuides = post.relatedGuideSlugs
+    .map(getBlogPostBySlug)
+    .filter((guide) => guide !== undefined);
 
   return (
     <>

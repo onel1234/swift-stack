@@ -1,5 +1,7 @@
 export const SITE_URL = 'https://www.swiftstack.digital';
 export const SITE_NAME = 'Swift Stack Digital';
+export const SITE_DESCRIPTION =
+  'Swift Stack Digital builds websites, online stores and custom software in Sri Lanka. We also help businesses with technical SEO and AI automation.';
 export const SITE_TAGLINE = 'Custom Websites · E-Commerce · Custom Software · SEO · AI Automation';
 export const DEFAULT_SOCIAL_IMAGES = [
   {

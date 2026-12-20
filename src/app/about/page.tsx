@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: `About ${SITE_NAME} | Web & Software Engineers in Sri Lanka`,
   },
   description:
-    'Swift Stack Digital builds custom websites, e-commerce online stores, CRM software, technical SEO systems, and AI automation from Kiribathgoda & Colombo for Sri Lankan and international companies.',
+    'Meet Swift Stack Digital, a team in Kiribathgoda, Sri Lanka, building websites, online stores and custom software for local and global businesses.',
   alternates: {
     canonical: '/about',
   },
